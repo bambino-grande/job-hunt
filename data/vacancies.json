@@ -65,7 +65,11 @@
   "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Java разработчик/Java Developer (стажер)» в Aston. Aston — аккредитованная ИТ-компания; в описании вакансии заявлена программа для начинающих без требования опыта, это подходит мне как студенту. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "active"
+  "status": "active",
+  "alt_urls": [
+   "https://hh.ru/vacancy/139834187",
+   "https://hh.ru/vacancy/139917561"
+  ]
  },
  {
   "id": "hh:139711217",
@@ -132,7 +136,11 @@
   "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Java-разработчик (ученик)» в Aston. Aston набирает начинающих Java-разработчиков по программе «ученик», где обучение сочетается с практикой. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "active"
+  "status": "active",
+  "alt_urls": [
+   "https://hh.ru/vacancy/139787535",
+   "https://hh.ru/vacancy/139876589"
+  ]
  },
  {
   "id": "hh:139968547",
@@ -356,29 +364,6 @@
   "status": "active"
  },
  {
-  "id": "hh:139917561",
-  "title": "Java разработчик/Java Developer (стажер)",
-  "company": "Aston",
-  "url": "https://hh.ru/vacancy/139917561",
-  "source": "hh.ru",
-  "location": "Удалёнка РФ",
-  "negotiable": true,
-  "stack": [
-   "Java",
-   "Spring"
-  ],
-  "level": "Стажировка",
-  "salary": "от 60 000 ₽ за месяц до вычета налогов",
-  "deadline": null,
-  "apply_method": "hh быстрый отклик",
-  "requirements_short": "ASTON международная аккредитованная IТ-компания, четырехкратный обладатель премии «Работодатель года» по версии Habr. С 2007 года мы создаём сложные IT-решения для крупнейших российских и международн",
-  "match_score": 78,
-  "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Java разработчик/Java Developer (стажер)» в Aston. Aston — аккредитованная ИТ-компания; в описании вакансии заявлена программа для начинающих без требования опыта, это подходит мне как студенту. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "status": "active"
- },
- {
   "id": "hh:137889443",
   "title": "Тестировщик ПО (стажер)",
   "company": "Neo Stack Technology",
@@ -465,28 +450,6 @@
   "requirements_short": "Кто сказал, что нужен опыт? Мы ценим твой потенциал! Мы — российская аккредитованная ИТ-компания, обладатель премии «Работодатель года» по версии Habr. C 2007 года разрабатываем цифровые решения для",
   "match_score": 50,
   "cover_letter": null,
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "status": "active"
- },
- {
-  "id": "hh:139876589",
-  "title": "Java-разработчик (ученик)",
-  "company": "Aston",
-  "url": "https://hh.ru/vacancy/139876589",
-  "source": "hh.ru",
-  "location": "Удалёнка РФ",
-  "negotiable": true,
-  "stack": [
-   "Java"
-  ],
-  "level": "Стажировка",
-  "salary": "от 60 000 ₽ за месяц до вычета налогов",
-  "deadline": null,
-  "apply_method": "hh быстрый отклик",
-  "requirements_short": "Вы хотите сменить профессию или начать карьеру в IT? Окончили ВУЗ и ищете перспективную работу? Прошли курсы, но не хватает опыта для трудоустройства? Лучшим стажерам гарантируем трудоустройство в ме",
-  "match_score": 70,
-  "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Java-разработчик (ученик)» в Aston. Aston набирает начинающих Java-разработчиков по программе «ученик», где обучение сочетается с практикой. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
   "status": "active"
@@ -584,29 +547,6 @@
   "status": "closed"
  },
  {
-  "id": "hh:139834187",
-  "title": "Java разработчик/Java Developer (стажер)",
-  "company": "Aston",
-  "url": "https://hh.ru/vacancy/139834187",
-  "source": "hh.ru",
-  "location": "Удалёнка РФ",
-  "negotiable": true,
-  "stack": [
-   "Java",
-   "Spring"
-  ],
-  "level": "Стажировка",
-  "salary": "от 60 000 ₽ за месяц до вычета налогов",
-  "deadline": null,
-  "apply_method": "hh быстрый отклик",
-  "requirements_short": "ASTON международная аккредитованная IТ-компания, четырехкратный обладатель премии «Работодатель года» по версии Habr. С 2007 года мы создаём сложные IT-решения для крупнейших российских и международн",
-  "match_score": 76,
-  "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Java разработчик/Java Developer (стажер)» в Aston. Aston — аккредитованная ИТ-компания; в описании вакансии заявлена программа для начинающих без требования опыта, это подходит мне как студенту. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "status": "active"
- },
- {
   "id": "hh:139789447",
   "title": "Стажер Junior Fullstack разработчик",
   "company": "ООО Омлук",
@@ -626,28 +566,6 @@
   "requirements_short": "Обязанности: -Базовые навыки Fullstack разработки на React + TypeScript, Java, Docker. -Создание прототипов с помощью инструментов визуальной разработки или AI; -Вёрстка по готовым макетам Figma; -Ко",
   "match_score": 66,
   "cover_letter": "Здравствуйте! Откликаюсь на позицию «Стажер Junior Fullstack разработчик» в Омлук: в обязанностях указаны React + TypeScript, Java и Docker. Я студент 3 курса ИТМО (ФИТиП, Software Engineering). Бэкенд пишу на Java и Spring Boot (REST, Spring Data JPA, PostgreSQL, Liquibase, Swagger/OpenAPI), упаковываю в Docker Compose, тестирую на JUnit 5 и Testcontainers. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Фронтенд знаю на базовом уровне и готов подтягивать. Могу совмещать с учёбой, формат обсуждаем. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "status": "active"
- },
- {
-  "id": "hh:139787535",
-  "title": "Java-разработчик (ученик)",
-  "company": "Aston",
-  "url": "https://hh.ru/vacancy/139787535",
-  "source": "hh.ru",
-  "location": "Удалёнка РФ",
-  "negotiable": true,
-  "stack": [
-   "Java"
-  ],
-  "level": "Стажировка",
-  "salary": "от 60 000 ₽ за месяц до вычета налогов",
-  "deadline": null,
-  "apply_method": "hh быстрый отклик",
-  "requirements_short": "Вы хотите сменить профессию или начать карьеру в IT? Окончили ВУЗ и ищете перспективную работу? Прошли курсы, но не хватает опыта для трудоустройства? Лучшим стажерам гарантируем трудоустройство в ме",
-  "match_score": 70,
-  "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Java-разработчик (ученик)» в Aston. Aston набирает начинающих Java-разработчиков по программе «ученик», где обучение сочетается с практикой. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
   "status": "active"
@@ -1053,5 +971,376 @@
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
   "status": "closed"
+ },
+ {
+  "id": "habr:1000170526",
+  "title": "Java Developer (Junior)",
+  "company": "ITK academy",
+  "url": "https://career.habr.com/vacancies/1000170526",
+  "source": "Хабр Карьера",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "Java",
+   "Kotlin",
+   "Spring",
+   "DevOps"
+  ],
+  "level": "Junior",
+  "salary": "от 75 000 ₽",
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Java/Kotlin core, Git, Spring (web, security, data, cloud, test), Spring Boot, OAuth/Keycloak — преимущество, Docker, Kafka, RabbitMQ.",
+  "match_score": 82,
+  "cover_letter": "Здравствуйте! Меня заинтересовала вакансия Junior Java Developer в ITK academy: в требованиях именно мой стек — Java, Spring Boot (web, security, data, test), Docker, OAuth/Keycloak и брокеры сообщений. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). В учебном проекте Car Dealership Backend реализовал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox; данные — PostgreSQL + Liquibase, тесты — JUnit 5, Mockito и Testcontainers, сборка на Gradle. Коммерческого опыта нет, но готов быстро учиться на реальных задачах и принимать ревью. Учусь очно, могу совмещать работу с учёбой; формат удалённый для меня удобен. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active",
+  "alt_urls": [
+   "https://youngjunior.ru/java/jobs/115630",
+   "https://youngjunior.ru/java/jobs/49277"
+  ]
+ },
+ {
+  "id": "habr:1000169581",
+  "title": "Java-разработчик (Junior)",
+  "company": "Лига Цифровой Экономики",
+  "url": "https://career.habr.com/vacancies/1000169581",
+  "source": "Хабр Карьера",
+  "location": "Москва гибрид",
+  "negotiable": true,
+  "stack": [
+   "Java"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Java, REST, Git, PostgreSQL; java-микросервисы для cloud-native биометрической системы (Kubernetes). Можно удалённо.",
+  "match_score": 74,
+  "cover_letter": "Здравствуйте! Меня заинтересовала вакансия Java-разработчика (Junior) в Лиге Цифровой Экономики: микросервисы на Java в cloud-native системе под Kubernetes — это близко к тому, что я делаю в учебных проектах. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). В проекте Car Dealership Backend сделал микросервисы на Spring Boot с REST/OpenAPI, PostgreSQL + Liquibase, Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, всё в Docker Compose и с интеграционными тестами на Testcontainers. Git и Gradle использую ежедневно. Опыта коммерческой разработки нет, но быстро вхожу в чужой код и готов к ревью. Совмещаю работу с учёбой; удалённый формат или гибрид с поездками в Москву обсуждаемы. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "ym:ontory-junior-java",
+  "title": "Junior Java Developer",
+  "company": "Ontory",
+  "url": "https://youngjunior.ru/backend/jobs/114636",
+  "source": "Telegram (young_june)",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "Java",
+   "Spring"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Java уровня Junior, ООП, коллекции, исключения, базовый SQL, Spring/Spring Boot, REST API. Полная удалёнка, 5/2.",
+  "match_score": 72,
+  "cover_letter": "Здравствуйте! Откликаюсь на вакансию Junior Java Developer в Ontory: полностью удалённая работа и Java на уровне Junior с базовым SQL, Spring Boot и REST — как раз то, на чём я строю учебные проекты. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). В Car Dealership Backend написал микросервисы на Spring Boot (REST, Swagger/OpenAPI, Data JPA/Hibernate, PostgreSQL, Liquibase), добавил Keycloak (OAuth2/JWT), RabbitMQ и gRPC, покрыл код тестами JUnit 5, Mockito и Testcontainers. Хорошо понимаю ООП, коллекции и обработку исключений, умею читать чужой код. Коммерческого опыта нет, но готов участвовать в реальных проектах и учиться; график совмещу с учёбой. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "ym:syberry-davinci-java",
+  "title": "Java Software Engineer (DaVinci)",
+  "company": "Syberry CIS",
+  "url": "https://youngjunior.ru/java/jobs/134301",
+  "source": "Telegram (young_june)",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "Java"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Junior Java Software Engineer в продуктовой команде DaVinci (инструменты и процессы разработки); опыт на странице не указан — уточнить.",
+  "match_score": 62,
+  "cover_letter": "Hello! I'm interested in the Java Software Engineer (junior) role on the DaVinci product team at Syberry. Building internal engineering tools and automation is a good fit for how I like to work: clean layered services, tests and CI. I'm a 3rd-year Software Engineering student at ITMO University (graduating 2028), English B2/C1 (IELTS 6.5). My main project, Car Dealership Backend, is a set of Java/Spring Boot microservices with Keycloak (OAuth2/JWT), RabbitMQ, gRPC and the Transactional Outbox pattern, backed by PostgreSQL + Liquibase and covered with JUnit 5, Mockito and Testcontainers; everything runs in Docker Compose. I have no commercial experience yet, but I learn fast and welcome code review. I can combine remote work with my studies. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "habr:1000168362",
+  "title": "Automation QA (Java)",
+  "company": "ITK academy",
+  "url": "https://career.habr.com/vacancies/1000168362",
+  "source": "Хабр Карьера",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "QA",
+   "Java",
+   "Spring"
+  ],
+  "level": "Junior",
+  "salary": "до 90 000 ₽",
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Java, Spring Boot, TestNG, Selenium, SQL, Git, CI/CD. Дубль в Казани: habr 1000168122.",
+  "match_score": 45,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active",
+  "alt_urls": [
+   "https://career.habr.com/vacancies/1000168122"
+  ]
+ },
+ {
+  "id": "habr:1000168365",
+  "title": "Junior Go Developer",
+  "company": "ITK academy",
+  "url": "https://career.habr.com/vacancies/1000168365",
+  "source": "Хабр Карьера",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "Go"
+  ],
+  "level": "Junior",
+  "salary": "75 000–125 000 ₽",
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Golang, SQL, базы данных, TCP, RESTful API.",
+  "match_score": 40,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "ym:interop-golang",
+  "title": "Junior Golang Developer",
+  "company": "Interop Labs",
+  "url": "https://youngjunior.ru/backend/jobs/112774",
+  "source": "Telegram (young_june)",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "Go"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Golang, MySQL/PostgreSQL/MongoDB, микросервисы, Git; Linux/Docker/Nginx — плюс. Fulltime.",
+  "match_score": 38,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "habr:1000170621",
+  "title": "Backend-разработчик (Python/Django)",
+  "company": "ТЛ Групп",
+  "url": "https://career.habr.com/vacancies/1000170621",
+  "source": "Хабр Карьера",
+  "location": "Москва гибрид",
+  "negotiable": true,
+  "stack": [
+   "Python"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Python, Django, Linux. Можно удалённо.",
+  "match_score": 30,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "habr:1000169608",
+  "title": "Junior DevOps Engineer",
+  "company": "Raft Digital Solutions",
+  "url": "https://career.habr.com/vacancies/1000169608",
+  "source": "Хабр Карьера",
+  "location": "Другой город офис/гибрид",
+  "negotiable": false,
+  "stack": [
+   "DevOps"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Git, Docker, Linux, Python, Kubernetes, Nginx, CI/CD. Ярославль.",
+  "match_score": 30,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "habr:1000169655",
+  "title": "DevOps Engineer (Junior)",
+  "company": "ITK academy",
+  "url": "https://career.habr.com/vacancies/1000169655",
+  "source": "Хабр Карьера",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "DevOps"
+  ],
+  "level": "Junior",
+  "salary": "100 000–125 000 ₽",
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Docker, Linux, Bash, GitLab. Нижний Новгород, можно удалённо.",
+  "match_score": 28,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "habr:1000170527",
+  "title": "Junior Frontend разработчик (React)",
+  "company": "Pulsea",
+  "url": "https://career.habr.com/vacancies/1000170527",
+  "source": "Хабр Карьера",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "JS/TS",
+   "Frontend"
+  ],
+  "level": "Junior",
+  "salary": "90 000–115 000 ₽",
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "React, TypeScript, Redux, Next.js, HTML/CSS.",
+  "match_score": 25,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "habr:1000168719",
+  "title": "Automation QA (Python)",
+  "company": "Eltex",
+  "url": "https://career.habr.com/vacancies/1000168719",
+  "source": "Хабр Карьера",
+  "location": "Другой город офис/гибрид",
+  "negotiable": false,
+  "stack": [
+   "QA",
+   "Python"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Python, Pytest, Docker, Linux. Новосибирск, офис.",
+  "match_score": 25,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "hh:139974286",
+  "title": "Стажер DS (classic ML)",
+  "company": "Сбер. Начало карьеры",
+  "url": "https://hh.ru/vacancy/139974286",
+  "source": "hh.ru",
+  "location": "Москва офис",
+  "negotiable": false,
+  "stack": [
+   "Data/ML",
+   "Python"
+  ],
+  "level": "Стажировка",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Опыт не требуется. DS-команда кредитных портфелей: Python, pandas, polars, Spark, SQL, классический ML.",
+  "match_score": 28,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "ym:alfa-ml-intern",
+  "title": "Стажер в команду машинного обучения (AI/ML Intern)",
+  "company": "Альфа-Банк",
+  "url": "https://youngjunior.ru/data/jobs/128773",
+  "source": "Telegram (young_june)",
+  "location": "Москва гибрид",
+  "negotiable": true,
+  "stack": [
+   "Data/ML",
+   "Python"
+  ],
+  "level": "Стажировка",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "PyTorch, Transformers, sklearn, pandas, SQL, Git; внутренняя ML-библиотека, эксперименты, внедрение в прод.",
+  "match_score": 25,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "ym:avito-ds-bootcamp",
+  "title": "Data Science Bootcamp",
+  "company": "Авито",
+  "url": "https://youngjunior.ru/data/jobs/134557",
+  "source": "Telegram (young_june)",
+  "location": "Удалёнка РФ",
+  "negotiable": true,
+  "stack": [
+   "Data/ML",
+   "Python"
+  ],
+  "level": "Программа",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Оплачиваемая 12-мес. программа; студенты 2–4 курса; Python, SQL, Git, ML-алгоритмы; от 30 ч/нед.",
+  "match_score": 28,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
+ },
+ {
+  "id": "prog:vk-midsprint",
+  "title": "VK MidSprint — программа стажировок",
+  "company": "VK",
+  "url": "https://internship.vk.company",
+  "source": "VK (internship.vk.company)",
+  "location": "Неизвестно",
+  "negotiable": true,
+  "stack": [
+   "Java",
+   "Other"
+  ],
+  "level": "Программа",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "форма на сайте",
+  "requirements_short": "Программа развития VK MidSprint: до двух направлений стажировки в заявке; актуальные направления и сроки — на странице.",
+  "match_score": 55,
+  "cover_letter": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status": "active"
  }
 ]

@@ -4,18 +4,36 @@
   "hh.ru": "https://hh.ru/search/vacancy?... (HTML, 1 страница на запрос)",
   "habr": "https://career.habr.com/vacancies/rss?qid=1&type=all (только первая страница)",
   "telegram": [
-   "jun_hi (дизайн, не нужен)"
-  ]
+   "young_june",
+   "yuniorapp",
+   "sofiandpartners (посты про офферы, вакансий нет)",
+   "jobforjunior (в основном зарубеж)",
+   "javadevjob",
+   "careerspace",
+   "it_vakansii_jobs (мало стажировок)",
+   "theyseeku",
+   "young_and_yandex",
+   "sberstudent"
+  ],
+  "youngjunior.ru": "страницы вакансий из Telegram-дайджестов"
  },
  "unavailable": [
+  "alfabank.ru/career",
   "api.hh.ru",
-  "t.me/s/itfreshjobs",
-  "t.me/s/ru_intern",
-  "t.me/s/javajobs",
-  "t.me/s/hhitjobs",
-  "t.me/s/forjuniors",
+  "career.avito.com/internships",
+  "career.kuper.ru",
+  "career.ozon.ru",
   "education.tbank.ru",
-  "sbergraduate.ru"
+  "route256.ozon.ru",
+  "rwb.ru/careers",
+  "sbergraduate.ru",
+  "selectel.ru",
+  "t.me/s/forjuniors",
+  "t.me/s/hhitjobs",
+  "t.me/s/itfreshjobs",
+  "t.me/s/javajobs",
+  "t.me/s/ru_intern",
+  "tbank.ru/career"
  ],
  "note": "Заходить с User-Agent браузера и curl -L; hh/habr отдают только первую страницу."
 }
