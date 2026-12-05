@@ -1,7 +1,7 @@
 {
- "run_date": "2026-12-03",
- "new_count": 58,
- "active_count": 115,
+ "run_date": "2026-12-05",
+ "new_count": 6,
+ "active_count": 119,
  "unavailable": [
   "api.hh.ru — 403 из облака",
   "hh.ru — только первая страница выдачи (по дизайну; покрытие через ~100 срезов)",
@@ -11,6 +11,7 @@
   "career.avito.com — не открывается",
   "career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers — страницы рендерятся скриптом, список вакансий не в HTML",
   "job.alfabank.ru, career.gazprombank.ru, career.kontur.ru, job.2gis.ru, career.lamoda.ru — не открываются",
-  "Kaspersky Safeboard, Positive Technologies, Самокат, Купер, Selectel, WB — нет списка стажировок в HTML / 403"
+  "Kaspersky Safeboard, Positive Technologies, Самокат, Купер, Selectel, WB — нет списка стажировок в HTML / 403",
+  "Закрыты по hh-перепроверке: 139840927, 139974286 (status: closed)"
  ]
 }
