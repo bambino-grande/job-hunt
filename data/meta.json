@@ -1,7 +1,7 @@
 {
- "run_date": "2026-12-07",
- "new_count": 4,
- "active_count": 123,
+ "run_date": "2026-12-09",
+ "new_count": 15,
+ "active_count": 129,
  "unavailable": [
   "api.hh.ru — 403 из облака",
   "hh.ru — только первая страница выдачи (по дизайну; покрытие через ~100 срезов)",
@@ -13,7 +13,9 @@
   "job.alfabank.ru, career.gazprombank.ru, career.kontur.ru, job.2gis.ru, career.lamoda.ru — не открываются",
   "Kaspersky Safeboard, Positive Technologies, Самокат, Купер, Selectel, WB — нет списка стажировок в HTML / 403",
   "hh.ru, area=113 — выдача включает зарубежные вакансии (Andersen, Kcell и др. — Баку/Ташкент/Алматы/Минск), исключены как не-РФ",
-  "Habr RSS — 215 вакансий, новых разработческих junior/intern нет",
-  "Telegram-каналы — посты-подборки без ссылок/новых dev-вакансий для junior"
+  "Habr RSS — 214 вакансий, новых разработческих junior/intern нет",
+  "Telegram-каналы — только дайджесты и Senior-вакансии; новых dev-стажировок с прямой ссылкой нет (HireWay Junior Java уже в базе)",
+  "hh.ru: стажировки Aston есть во многих городах — собраны СПб/Москва, остальные города как дубли не добавлялись",
+  "hh.ru, Минск/Алматы/Ташкент/Баку/Тбилиси (IDT, Itransition, Kcell и др.) — исключены как не-РФ"
  ]
 }
