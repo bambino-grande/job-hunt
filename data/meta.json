@@ -1,21 +1,14 @@
 {
- "run_date": "2026-12-17",
- "new_count": 7,
- "active_count": 158,
+ "run_date": "2026-12-19",
+ "new_count": 12,
+ "active_count": 160,
  "unavailable": [
   "api.hh.ru — 403 из облака",
-  "education.tbank.ru / tbank.ru/career — не открывается (hh-вакансии Т-Банка в архиве с 4 сентября 2026)",
-  "sbergraduate.ru — не открывается",
-  "route256.ozon.ru — не открывается",
-  "career.avito.com — не открывается",
-  "career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers — страницы рендерятся скриптом, список вакансий не в HTML",
-  "job.alfabank.ru, career.gazprombank.ru, career.kontur.ru, job.2gis.ru, career.lamoda.ru — не открываются",
-  "Kaspersky Safeboard, Positive Technologies, Самокат, Купер, Selectel, WB — нет списка стажировок в HTML / 403",
-  "hh.ru, area=113 — выдача включает зарубежные вакансии (Andersen, Kcell и др. — Баку/Ташкент/Алматы/Минск), исключены как не-РФ",
-  "hh.ru: стажировки Aston есть во многих городах — собраны СПб/Москва, остальные города как дубли не добавлялись",
-  "hh.ru, Минск/Алматы/Ташкент/Баку/Тбилиси (IDT, Itransition, Kcell и др.) — исключены как не-РФ",
-  "hh.ru — 1 страница на запрос (JSON в HTML): обойдено 103 среза, 1114 уникальных; новых разработческих в РФ — 5 (остальное не-IT/зарубеж/Aston в других городах); 8 вакансий в архиве → closed",
-  "Habr RSS — 192 уникальных по 12 запросам, новых dev-вакансий для junior/intern нет",
-  "Telegram-каналы (10 проверены, живы) — прямых dev-стажировок нет, кроме дайджестов youngjunior: добавлены Силовые машины (Java, СПб) и Авито ML-стажёр"
+  "education.tbank.ru / tbank.ru/career, sbergraduate.ru, route256.ozon.ru, career.avito.com — не открываются (не перепроверялись, как и раньше)",
+  "career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers — списки рендерятся скриптом, вакансий в HTML нет",
+  "job.alfabank.ru, career.gazprombank.ru, career.kontur.ru, job.2gis.ru, career.lamoda.ru, Kaspersky Safeboard, Positive Technologies, Самокат, Купер, Selectel, WB — не проверялись в этом запуске (ранее недоступны)",
+  "hh.ru: обойдено 103 среза, 1058 уникальных; новых разработческих в РФ — 9 (остальное не-IT/не-РФ/Aston и Andersen/IDT в других странах и городах); Aston в других городах как дубли не добавлялись",
+  "Habr RSS — 185 уникальных по 12 запросам; новых dev-вакансий для junior/intern — 2; 9 вакансий закрыты (404/архив)",
+  "Telegram-каналы (10 проверены, живы) — почти всё дубли уже известных; Andersen/IDT trainee — не РФ (Грузия/Минск), исключены"
  ]
 }
