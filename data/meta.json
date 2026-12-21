@@ -1,14 +1,14 @@
 {
- "run_date": "2026-12-19",
- "new_count": 12,
- "active_count": 160,
+ "run_date": "2026-12-21",
+ "new_count": 4,
+ "active_count": 153,
  "unavailable": [
   "api.hh.ru — 403 из облака",
-  "education.tbank.ru / tbank.ru/career, sbergraduate.ru, route256.ozon.ru, career.avito.com — не открываются (не перепроверялись, как и раньше)",
+  "education.tbank.ru / tbank.ru/career, sbergraduate.ru, route256.ozon.ru, career.avito.com — не открываются (не перепроверялись)",
   "career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers — списки рендерятся скриптом, вакансий в HTML нет",
   "job.alfabank.ru, career.gazprombank.ru, career.kontur.ru, job.2gis.ru, career.lamoda.ru, Kaspersky Safeboard, Positive Technologies, Самокат, Купер, Selectel, WB — не проверялись в этом запуске (ранее недоступны)",
-  "hh.ru: обойдено 103 среза, 1058 уникальных; новых разработческих в РФ — 9 (остальное не-IT/не-РФ/Aston и Andersen/IDT в других странах и городах); Aston в других городах как дубли не добавлялись",
-  "Habr RSS — 185 уникальных по 12 запросам; новых dev-вакансий для junior/intern — 2; 9 вакансий закрыты (404/архив)",
-  "Telegram-каналы (10 проверены, живы) — почти всё дубли уже известных; Andersen/IDT trainee — не РФ (Грузия/Минск), исключены"
+  "hh.ru: обойдено 114 срезов, 541 уникальных id (в основном курьеры/не-IT); новых разработческих в РФ — 3 (остальное — Aston/Andersen/IDT в других городах и странах, дубли Aston в СПб/Москве добавлены в alt_urls); закрыто 6 вакансий",
+  "Habr RSS — 180 уникальных по 12 запросам; новых dev-вакансий для junior/intern — 0; закрыто 2 (404)",
+  "Telegram (10 каналов, все живы) — в основном дубли; новая: credexa (СПб). Исключены: Go Proxyone (Беларусь/Кыргызстан), АТБ QA (нужен 1+ год), Andersen (не РФ)"
  ]
 }
