@@ -1,14 +1,12 @@
 {
- "run_date": "2026-12-21",
- "new_count": 4,
- "active_count": 153,
+ "run_date": "2026-12-23",
+ "new_count": 14,
+ "active_count": 167,
  "unavailable": [
-  "api.hh.ru — 403 из облака",
-  "education.tbank.ru / tbank.ru/career, sbergraduate.ru, route256.ozon.ru, career.avito.com — не открываются (не перепроверялись)",
-  "career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers — списки рендерятся скриптом, вакансий в HTML нет",
-  "job.alfabank.ru, career.gazprombank.ru, career.kontur.ru, job.2gis.ru, career.lamoda.ru, Kaspersky Safeboard, Positive Technologies, Самокат, Купер, Selectel, WB — не проверялись в этом запуске (ранее недоступны)",
-  "hh.ru: обойдено 114 срезов, 541 уникальных id (в основном курьеры/не-IT); новых разработческих в РФ — 3 (остальное — Aston/Andersen/IDT в других городах и странах, дубли Aston в СПб/Москве добавлены в alt_urls); закрыто 6 вакансий",
-  "Habr RSS — 180 уникальных по 12 запросам; новых dev-вакансий для junior/intern — 0; закрыто 2 (404)",
-  "Telegram (10 каналов, все живы) — в основном дубли; новая: credexa (СПб). Исключены: Go Proxyone (Беларусь/Кыргызстан), АТБ QA (нужен 1+ год), Andersen (не РФ)"
+  "api.hh.ru — 403 из облака (не использовался)",
+  "Карьерные сайты бигтеха (education.tbank.ru, sbergraduate.ru, route256.ozon.ru, career.avito.com, career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers, rwb.ru/careers и др.) — не открываются или рендерятся скриптом, в этом запуске не перепроверялись",
+  "hh.ru: обойдено 103 среза (до 50 вакансий на страницу), 1058 уникальных id; новых разработческих в РФ — 9, ссылок Aston добавлено в alt_urls: 24; обновлён last_seen у 76",
+  "Habr RSS — 178 уникальных по 12 запросам; новых junior/intern dev — 1 (AGIMA), остальное middle/senior",
+  "Telegram (10 каналов живы) — в основном дайджесты youngjunior; новых релевантных: Альфа Селлер (.NET/Angular), Алабуга (СПб). Исключены: Proxyone Go (Беларусь/Кыргызстан), вакансии с опытом 2+ лет"
  ]
 }

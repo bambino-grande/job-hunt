@@ -18,7 +18,7 @@
   "match_score": 15,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -77,7 +77,18 @@
    "https://hh.ru/vacancy/139421477",
    "https://hh.ru/vacancy/139518956",
    "https://hh.ru/vacancy/139649911",
-   "https://hh.ru/vacancy/140110147"
+   "https://hh.ru/vacancy/140110147",
+   "https://hh.ru/vacancy/140973770",
+   "https://hh.ru/vacancy/140890010",
+   "https://hh.ru/vacancy/140694419",
+   "https://hh.ru/vacancy/140607587",
+   "https://hh.ru/vacancy/139787535",
+   "https://hh.ru/vacancy/139876589",
+   "https://hh.ru/vacancy/140148404",
+   "https://hh.ru/vacancy/140251924",
+   "https://hh.ru/vacancy/140344669",
+   "https://hh.ru/vacancy/140383259",
+   "https://hh.ru/vacancy/140482571"
   ]
  },
  {
@@ -123,7 +134,7 @@
   "match_score": 72,
   "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Junior Java разработчик» в ThreadProof. В требованиях — Java Core, ООП, коллекции, Git и базовый Spring Boot; именно на этом построены мои учебные проекты, а JUnit 5 и Mockito я использую в каждом из них. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -146,7 +157,7 @@
   "match_score": 70,
   "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Java-разработчик (ученик)» в Aston. Aston набирает начинающих Java-разработчиков по программе «ученик», где обучение сочетается с практикой. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": [
    "https://hh.ru/vacancy/139787535",
@@ -183,7 +194,7 @@
   "match_score": 60,
   "cover_letter": "Здравствуйте! Меня заинтересовала позиция «Junior Java-разработчик (автотесты на Java)» в компании-работодателя. Вакансия посвящена автотестам на Java с наставником; тесты я пишу на JUnit 5 и Mockito, а интеграционные — с Testcontainers. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). Основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST и Swagger/OpenAPI, Docker/Compose, JUnit 5, Mockito, Testcontainers, Gradle. В учебном проекте Car Dealership Backend сделал микросервисы на Spring Boot с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл интеграционными тестами на Testcontainers. Учусь очно, но могу совмещать работу с учёбой; гибрид и выезды в офис обсуждаемы. Буду рад пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -206,7 +217,7 @@
   "match_score": 15,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -322,7 +333,7 @@
   "match_score": 22,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -414,7 +425,7 @@
   "match_score": 28,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -467,9 +478,16 @@
   "match_score": 42,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active",
-  "alt_urls": []
+  "alt_urls": [
+   "https://hh.ru/vacancy/140972809",
+   "https://hh.ru/vacancy/140681408",
+   "https://hh.ru/vacancy/140680034",
+   "https://hh.ru/vacancy/140597019",
+   "https://hh.ru/vacancy/140142759",
+   "https://hh.ru/vacancy/140065337"
+  ]
  },
  {
   "id": "hh:139884955",
@@ -491,7 +509,7 @@
   "match_score": 50,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": [
    "https://hh.ru/vacancy/140065337",
@@ -593,7 +611,7 @@
   "match_score": 15,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -641,7 +659,7 @@
   "match_score": 44,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -733,7 +751,7 @@
   "match_score": 15,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -757,7 +775,7 @@
   "match_score": 15,
   "cover_letter": null,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -1470,7 +1488,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -1495,7 +1513,7 @@
    "https://hh.ru/vacancy/89846835"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -1528,7 +1546,11 @@
    "https://hh.ru/vacancy/140350210",
    "https://hh.ru/vacancy/140290678",
    "https://hh.ru/vacancy/140254001",
-   "https://hh.ru/vacancy/140370866"
+   "https://hh.ru/vacancy/140370866",
+   "https://hh.ru/vacancy/140686522",
+   "https://hh.ru/vacancy/140608131",
+   "https://hh.ru/vacancy/140540096",
+   "https://hh.ru/vacancy/140474149"
   ],
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-17",
@@ -1629,7 +1651,7 @@
    "https://hh.ru/vacancy/139545583"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -1652,7 +1674,7 @@
   "cover_letter": "Здравствуйте! Я Тигран Погосян, студент 3 курса ИТМО (Software Engineering), и вы упомянули, что рассматриваете студентов последних курсов. Из вашего списка уверенно владею: Java Core, коллекции, generics, Stream API, многопоточность, исключения, SQL и реляционная модель, Maven/Gradle, Git, Docker. На Spring Boot, Hibernate и PostgreSQL написал микросервисный Car Dealership Backend (Keycloak, RabbitMQ, gRPC, Testcontainers). Привык читать UML и ER-диаграммы. График по договорённости меня устраивает: учёбу совмещу. Коммерческого опыта нет, готов набираться его у вас. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -1698,7 +1720,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -1767,7 +1789,7 @@
   "cover_letter": "Здравствуйте! Меня зовут Тигран Погосян, я студент 3 курса ИТМО (ФИТиП, Software Engineering). Ваши ожидания почти полностью совпадают с моим стеком: Java, Spring Boot (MVC, Data JPA, Security), Hibernate, PostgreSQL, Liquibase, Docker/Compose, Gradle. В pet-проекте Car Dealership Backend я построил микросервисы с авторизацией через Keycloak (OAuth2/JWT), RabbitMQ, gRPC, Transactional Outbox и интеграционными тестами на Testcontainers (JUnit 5, Mockito). Понимаю ACID, индексы и их выбор. Могу работать удалённо, формат 5/2 с гибким началом подходит; учёбу совмещу. Коммерческого опыта нет, но готов быстро учиться на задачах команды. Код проектов — на GitHub. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -1888,7 +1910,7 @@
   "cover_letter": "Здравствуйте! Меня зовут Тигран Погосян, студент 3 курса ИТМО (Software Engineering). Работаю с C++ (C++17/23, CMake, GTest) и C#/.NET: написал интерпретатор ITMOScript на C++23 (лексер, парсер, AST), а также симуляторы на C# с паттернами проектирования и ATM Web API на ASP.NET Core. Хорошо знаю ООП, алгоритмы и структуры данных, интересна 3D-графика и линейная алгебра. Проекты тренажёров и AR/VR подходят для практики на реальных задачах. Я студент, поэтому смогу выходить на частичную занятость; по формату и городу готов обсудить. Коммерческого опыта нет, но с удовольствием освою Unity и OpenGL. Код на GitHub. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -1911,7 +1933,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2027,7 +2049,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2050,7 +2072,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2074,7 +2096,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2097,7 +2119,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2121,7 +2143,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2149,7 +2171,7 @@
    "https://hh.ru/vacancy/140256850"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2244,7 +2266,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2290,7 +2312,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2336,7 +2358,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2359,7 +2381,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2451,7 +2473,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2474,7 +2496,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2497,7 +2519,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2852,7 +2874,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2900,7 +2922,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2923,7 +2945,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -2993,7 +3015,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3090,10 +3112,11 @@
   "cover_letter": "Здравствуйте! Меня зовут Тигран Погосян, я студент 3-го курса ИТМО (ФИТиП, Software Engineering), живу в Санкт-Петербурге. Хочу пройти программу Aston по Java: мой основной стек — Java, Spring Boot/MVC/Data JPA/Security, Hibernate, PostgreSQL, Liquibase, REST/OpenAPI, Docker, JUnit 5, Mockito, Testcontainers. В проекте Car Dealership Backend сделал микросервисы с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, покрыл их интеграционными тестами. Хочу углубить практику на реальных командных задачах и код-ревью. Учусь, поэтому могу совмещать; формат и поездки в Москву обсуждаемы. Telegram: @bambinoGrande, почта: tigran.a.pogosian.internship@gmail.com, GitHub: github.com/bambino-grande. Буду рад пройти отбор.",
   "alt_urls": [
    "https://hh.ru/vacancy/139433656",
-   "https://hh.ru/vacancy/140302572"
+   "https://hh.ru/vacancy/140302572",
+   "https://hh.ru/vacancy/140446377"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3115,9 +3138,11 @@
   "requirements_short": "Стажировка QA Java: теория тестирования, SQL, базовая Java, JUnit/TestNG, Selenium.",
   "match_score": 50,
   "cover_letter": null,
-  "alt_urls": [],
+  "alt_urls": [
+   "https://hh.ru/vacancy/140974657"
+  ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3241,7 +3266,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3264,7 +3289,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3311,7 +3336,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3380,7 +3405,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3426,7 +3451,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3477,7 +3502,7 @@
    "https://hh.ru/vacancy/137302610"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3500,7 +3525,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3546,7 +3571,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3569,7 +3594,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3593,7 +3618,7 @@
   "cover_letter": "Здравствуйте! Меня заинтересовала стажировка «Java разработчик/Java Developer (стажер)» в Aston: программа рассчитана на начинающих без коммерческого опыта, а требования (ООП, Java Core, Spring, Hibernate, PostgreSQL, unit-тесты, Git) совпадают с моим стеком. Я студент 3 курса ИТМО (ФИТиП, Software Engineering, выпуск 2028). В проекте Car Dealership Backend сделал микросервисы на Spring Boot (Data JPA, Security, Hibernate, PostgreSQL, Liquibase) с Keycloak (OAuth2/JWT), RabbitMQ, gRPC и Transactional Outbox, тесты — JUnit 5, Mockito, Testcontainers, сборка на Gradle, запуск в Docker Compose. Могу совмещать обучение с учёбой в вузе; гибрид и выезды в офис обсуждаемы. Готов пройти отбор и показать код. Контакты: tigran.a.pogosian.internship@gmail.com, Telegram @bambinoGrande, github.com/bambino-grande.",
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3615,7 +3640,9 @@
   "requirements_short": "Aston: обучающая программа 3–4 мес. с последующим трудоустройством; JavaScript, HTML/CSS, React; опыт не нужен.",
   "match_score": 38,
   "cover_letter": null,
-  "alt_urls": [],
+  "alt_urls": [
+   "https://hh.ru/vacancy/140892743"
+  ],
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-19",
   "status": "active"
@@ -3689,7 +3716,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3712,7 +3739,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3736,7 +3763,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3854,7 +3881,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3877,7 +3904,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3900,7 +3927,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3946,7 +3973,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -3969,7 +3996,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4018,7 +4045,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4066,7 +4093,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4113,7 +4140,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4160,7 +4187,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4184,7 +4211,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4208,7 +4235,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4288,7 +4315,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "salary": null,
   "deadline": null,
@@ -4357,7 +4384,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "status": "active",
   "salary": "100 000–125 000 ₽",
   "deadline": null,
@@ -4380,7 +4407,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "salary": null,
   "deadline": null,
@@ -4537,7 +4564,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4561,7 +4588,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4608,7 +4635,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4634,7 +4661,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4657,7 +4684,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4680,7 +4707,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4703,7 +4730,7 @@
   "cover_letter": null,
   "alt_urls": [],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active"
  },
  {
@@ -4750,7 +4777,7 @@
   "match_score": 45,
   "cover_letter": "",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -4797,7 +4824,7 @@
   "match_score": 35,
   "cover_letter": "",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  },
@@ -4823,6 +4850,337 @@
   "cover_letter": "",
   "first_seen": "2026-12-21",
   "last_seen": "2026-12-21",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140871328",
+  "title": "Стажер-разработчик frontend (BigData / BI)",
+  "company": "КРОК",
+  "url": "https://hh.ru/vacancy/140871328",
+  "source": "hh.ru",
+  "location": "Москва офис",
+  "negotiable": false,
+  "stack": [
+   "JS/TS",
+   "Frontend"
+  ],
+  "level": "Стажировка",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Студент старших курсов; базовые JS/TS/HTML/CSS, Git, SQL; проекты по внедрению BI-систем, наставник, путь до junior ~6 мес.",
+  "match_score": 30,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140968673",
+  "title": "Стажёр фулстек-разработчик / Intern full-stack",
+  "company": "ГК «Снабжение»",
+  "url": "https://hh.ru/vacancy/140968673",
+  "source": "hh.ru",
+  "location": "СПб офис",
+  "negotiable": false,
+  "stack": [
+   "Python",
+   "JS/TS"
+  ],
+  "level": "Стажировка",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Внутренние веб-сервисы, CRM, интеграции с API, парсеры и боты; стек Python/Django/Flask, PostgreSQL, Redis.",
+  "match_score": 45,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140968541",
+  "title": "Python-разработчик (начинающий)",
+  "company": "ГК «Снабжение»",
+  "url": "https://hh.ru/vacancy/140968541",
+  "source": "hh.ru",
+  "location": "СПб офис",
+  "negotiable": false,
+  "stack": [
+   "Python"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Система трекинга, поиск по каталогам, микросервисы; Python, Django, Flask, PostgreSQL, Redis, Celery, RabbitMQ.",
+  "match_score": 45,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140623170",
+  "title": "Стажёр AQA Python Engineer",
+  "company": "TechCore",
+  "url": "https://hh.ru/vacancy/140623170",
+  "source": "hh.ru",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "QA",
+   "Python"
+  ],
+  "level": "Стажировка",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Теория тестирования, язык программирования на уровне ООП, автоматизация UI (Selenium/Playwright).",
+  "match_score": 35,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140965088",
+  "title": "Стажёр-тестировщик (QA, Зеленоград)",
+  "company": "ESMART Devices",
+  "url": "https://hh.ru/vacancy/140965088",
+  "source": "hh.ru",
+  "location": "Москва офис",
+  "negotiable": false,
+  "stack": [
+   "QA"
+  ],
+  "level": "Стажировка",
+  "salary": "до 70 000 ₽ gross",
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Тестирование мобильных/desktop/web приложений и устройств (RFID), тест-кейсы, автотесты на Python; офис 5/2.",
+  "match_score": 25,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140994026",
+  "title": "Стажёр QA",
+  "company": "Fortech",
+  "url": "https://hh.ru/vacancy/140994026",
+  "source": "hh.ru",
+  "location": "Другой город офис/гибрид",
+  "negotiable": false,
+  "stack": [
+   "QA"
+  ],
+  "level": "Стажировка",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Оплачиваемая стажировка: тестирование мобильных и веб-приложений под руководством ментора; Ростов-на-Дону.",
+  "match_score": 20,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140858424",
+  "title": "Программист 1С (стажёр)",
+  "company": "Компания Апогей",
+  "url": "https://hh.ru/vacancy/140858424",
+  "source": "hh.ru",
+  "location": "Другой город офис/гибрид",
+  "negotiable": true,
+  "stack": [
+   "1С"
+  ],
+  "level": "Стажировка",
+  "salary": "80 000 ₽",
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Доработка 1С для бухгалтерий госучреждений; студентов рассматривают, гибкий график от 25 ч/нед; Самара.",
+  "match_score": 15,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140994795",
+  "title": "Программист 1С-стажёр",
+  "company": "ГК СМК",
+  "url": "https://hh.ru/vacancy/140994795",
+  "source": "hh.ru",
+  "location": "Другой город офис/гибрид",
+  "negotiable": false,
+  "stack": [
+   "1С"
+  ],
+  "level": "Стажировка",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "Студенты/выпускники ИТ-вузов; оплачиваемое обучение по вечерам, разработка в 1С; Нижний Новгород.",
+  "match_score": 12,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "hh:140303824",
+  "title": "Стажёр по выявлению угроз и уязвимостей в инфраструктуре",
+  "company": "Банк ПСБ",
+  "url": "https://hh.ru/vacancy/140303824",
+  "source": "hh.ru",
+  "location": "СПб офис",
+  "negotiable": false,
+  "stack": [
+   "Other"
+  ],
+  "level": "Стажировка",
+  "salary": "62 000 ₽",
+  "deadline": null,
+  "apply_method": "hh быстрый отклик",
+  "requirements_short": "ИБ: анализ уязвимостей и векторов атак, основы ОС/сетей, Bash/Python, Docker/Kubernetes — плюс.",
+  "match_score": 25,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "youngjunior:180098",
+  "title": "Backend-разработчик C#/.NET (BPMSoft, есть сервисы на Java)",
+  "company": "Альфа Селлер Технологии",
+  "url": "https://youngjunior.ru/backend/jobs/180098",
+  "source": "Telegram (young_june)",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "C#/.NET",
+   "Java"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Junior-уровень; развитие платформы BPMSoft, интеграции с внутренними и внешними сервисами, C#/.NET и сервисы на Java.",
+  "match_score": 62,
+  "cover_letter": "Здравствуйте! Меня зовут Тигран Погосян, я студент 3 курса ИТМО (Software Engineering, ФИТиП). Ваша вакансия backend-разработчика C#/.NET с сервисами на Java на платформе Альфа-Селлера мне интересна тем, что это реальная интеграционная бэкенд-работа. Мой основной стек — Java, Spring Boot, PostgreSQL, Liquibase, RabbitMQ, gRPC, Keycloak/OAuth2, Docker и Testcontainers: в проекте Car Dealership Backend я построил микросервисы с Transactional Outbox и авторизацией через Keycloak. Также я написал ATM Web API на ASP.NET Core со слоистой архитектурой и проекты на C# с паттернами проектирования — это закрывает и .NET-часть, и работу на Java. Коммерческого опыта пока нет, но готов быстро входить в задачи; учёба позволяет совмещать работу в гибком графике, формат удалённый подходит. Telegram: @bambinoGrande, почта: tigran.a.pogosian.internship@gmail.com, GitHub: github.com/bambino-grande.",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "youngjunior:180108",
+  "title": "Frontend-разработчик JavaScript/Angular (BPMSoft)",
+  "company": "Альфа Селлер Технологии",
+  "url": "https://youngjunior.ru/javascript/jobs/180108",
+  "source": "Telegram (young_june)",
+  "location": "Удалёнка РФ",
+  "negotiable": false,
+  "stack": [
+   "JS/TS",
+   "Frontend"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Junior; интерфейсы платформы BPMSoft и веб-модули, JavaScript/Angular.",
+  "match_score": 25,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "youngjunior:175331",
+  "title": "Разработчик ROS 2 (C++/Python)",
+  "company": "Алабуга. Менеджмент",
+  "url": "https://youngjunior.ru/python/jobs/175331",
+  "source": "Telegram (young_june)",
+  "location": "СПб офис",
+  "negotiable": false,
+  "stack": [
+   "C++",
+   "Python"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Робототехника: ROS 2-пакеты, Nodes/Topics/Actions, DDS/QoS; C++ и Python, Linux, Git, CMake.",
+  "match_score": 40,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "youngjunior:175187",
+  "title": "Разработчик симуляций и RL",
+  "company": "Алабуга. Менеджмент",
+  "url": "https://youngjunior.ru/python/jobs/175187",
+  "source": "Telegram (young_june)",
+  "location": "СПб офис",
+  "negotiable": false,
+  "stack": [
+   "Python",
+   "Data/ML"
+  ],
+  "level": "Junior",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "другое",
+  "requirements_short": "Python, NumPy, PyTorch, симуляторы (Isaac Sim/MuJoCo), основы RL; Linux, Git.",
+  "match_score": 25,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "status": "active",
+  "alt_urls": []
+ },
+ {
+  "id": "habr:1000167929",
+  "title": "Стажёр AI-разработчик (full-stack, вайбкодинг)",
+  "company": "AGIMA",
+  "url": "https://career.habr.com/vacancies/1000167929",
+  "source": "Хабр Карьера",
+  "location": "Москва гибрид",
+  "negotiable": true,
+  "stack": [
+   "JS/TS",
+   "Python",
+   "Other"
+  ],
+  "level": "Стажировка",
+  "salary": null,
+  "deadline": null,
+  "apply_method": "форма на сайте",
+  "requirements_short": "Внутренний R&D: AI-инструменты для команды и продуктов; full-stack задачи с AI-агентами.",
+  "match_score": 40,
+  "cover_letter": null,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
   "status": "active",
   "alt_urls": []
  }
