@@ -1,12 +1,12 @@
 {
- "run_date": "2026-12-25",
- "new_count": 8,
- "active_count": 160,
+ "run_date": "2026-12-27",
+ "new_count": 6,
+ "active_count": 164,
  "unavailable": [
   "api.hh.ru — 403 из облака (не использовался)",
-  "Карьерные сайты бигтеха (education.tbank.ru, sbergraduate.ru, route256.ozon.ru, career.avito.com, career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers, rwb.ru/careers и др.) — не открываются или рендерятся скриптом, в этом запуске не перепроверялись",
-  "hh.ru: 103 среза, 571 уникальный id; новых релевантных разработческих в РФ — 7 (Ozon ×2, ЦТП, Okkam, Сбер DS ×2, Первый Бит 1С); Aston (3 города) добавлены в alt_urls; закрыто 15 устаревших (в архиве)",
-  "Habr RSS — 12 запросов, 169 уникальных; новых junior/intern dev — 1 (ITK academy QA Java)",
-  "Telegram (10 каналов живы) — в основном дайджесты youngjunior без прямых новых вакансий разработки сверх hh/Habr; отдельных новых релевантных постов не найдено"
+  "Карьерные сайты бигтеха (education.tbank.ru, sbergraduate.ru, route256.ozon.ru, career.avito.com, career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers, rwb.ru/careers и др.) — рендерятся скриптом, в этом запуске не перепроверялись",
+  "hh.ru: 103 среза, 522 уникальных id; новых релевантных разработческих в РФ — 5 (Aston React СПб, Bell нагрузочное тестирование, НТЦ ЕЭС Python, ТатАИСЭнерго LLMOps, Пауэр Аиконтрол CV); 2 закрыто (в архиве); ЦФТ Junior Java (цифровой рубль) уже в архиве",
+  "Habr RSS — 12 запросов, 158 уникальных; новых junior/intern разработческих нет (в основном senior/middle и не-dev)",
+  "Telegram (10 каналов живы) — новых прямых вакансий: 1 (Лаборатория «Космос», embedded C, СПб)"
  ]
 }
