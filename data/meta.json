@@ -1,12 +1,12 @@
 {
- "run_date": "2026-12-29",
- "new_count": 10,
- "active_count": 167,
+ "run_date": "2026-12-31",
+ "new_count": 2,
+ "active_count": 150,
  "unavailable": [
   "api.hh.ru — 403 из облака (не использовался)",
   "Карьерные сайты бигтеха (education.tbank.ru, sbergraduate.ru, route256.ozon.ru, career.avito.com, career.ozon.ru, yandex.ru/yaintern, internship.vk.company, jetbrains.com/careers, rwb.ru/careers и др.) — рендерятся скриптом, в этом запуске не перепроверялись",
-  "hh.ru: 103 среза, 528 уникальных id; новых релевантных — 7 (Т-Банк Java СПб / .NET / Go / Frontend, ГК «Снабжение», FunFlow, PHP); 7 закрыто (в архиве/404); 3 дубля Aston слиты",
-  "Habr RSS — 12 запросов, 155 уникальных; новых junior/intern разработческих нет",
-  "Telegram (10 каналов живы) — новых прямых вакансий: 3 (ITK academy Go, Itransition .NET, Ozon ML); Team.Inno Trainee Java пропущен (нужен немецкий B1+)"
+  "hh.ru: 102 среза, 552 уникальных id; новых релевантных в РФ — 2 (Aston DevOps, ГК «Снабжение» Python); 24 закрыто (archived); 5 «переоткрыты» (снова в выдаче); Mad Devs Junior C++ пропущен (опыт 1–3 года); IDT/Andersen/Modsen — не РФ",
+  "Habr RSS — 12 запросов, 149 id; новых junior/intern разработческих нет (поисковые выдачи — middle/senior)",
+  "Telegram (10 каналов живы) — новых прямых вакансий нет, дайджесты ссылаются на уже известные hh-вакансии"
  ]
 }
